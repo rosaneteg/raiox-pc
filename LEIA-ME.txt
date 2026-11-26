@@ -1,0 +1,21 @@
+﻿RAIO-X DO PC - como usar
+========================
+
+1. Copie a pasta inteira (os dois arquivos juntos) para o computador ou pendrive.
+2. Dê dois cliques em "Abrir Raio-X.bat".
+3. Digite o nome do aluno ou da dupla e aperte Enter.
+4. Em uns 30 segundos a ficha abre no navegador e também fica salva na Área de Trabalho.
+
+- Não precisa instalar nada nem de internet.
+- O programa só LÊ informações; não muda nada no computador.
+- Funciona no Windows 10 e no 11 (no Windows 7 alguns itens podem aparecer como "não identificado").
+- Para ver o chip TPM, clique com o botão direito no .bat e escolha "Executar como administrador".
+
+Se aparecer o aviso azul "O Windows protegeu o computador":
+clique em "Mais informações" e depois em "Executar assim mesmo".
+
+Se a escola bloquear o PowerShell, use os programas que já vêm no Windows:
+- Win + R -> msinfo32  (Informações do Sistema)
+- Win + R -> dxdiag    (vídeo e sistema)
+- Ctrl + Shift + Esc -> aba Desempenho (CPU, memória, disco, rede)
+- Win + X -> Gerenciador de Dispositivos (drivers)
